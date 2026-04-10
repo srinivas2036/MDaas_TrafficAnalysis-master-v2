@@ -1,0 +1,2 @@
+input_file = "/home/akunchala/Documents/z_Datasets/TUM_TrafficDataset/03_TUMTraffic-VideoQA/raw_videos/compressed_data_log_ws_01_2022-12-11-13-22-17_6897__s40_n_cam_far_image_raw_video_part4.mp4"
+root_dir = "/opt/nvidia/deepstream/deepstream-8.0/sources/deepstream_python_apps/apps/deepstream-test1"

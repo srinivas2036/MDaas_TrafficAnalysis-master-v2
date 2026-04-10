@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Generated runtime artifacts
+tracking.csv
+tracking_output.mp4
+lanes_debug.png
+analytics_output.mp4
+traffic_metrics.csv
+lane_stats.csv
+road_stats.csv
+lane_timeseries.csv
+road_timeseries.csv
+calibration.json
+calibration_debug.png
+
+# TensorRT engine files (large, machine-specific)
+*.engine
+*.trt
+
+# Temp config files written at runtime
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
